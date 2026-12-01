@@ -1,0 +1,142 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080e1c;
+  color: #e2e7f2;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 20% 30%, white, transparent),
+    radial-gradient(2px 2px at 70% 60%, white, transparent),
+    radial-gradient(1px 1px at 40% 80%, white, transparent),
+    radial-gradient(2px 2px at 90% 20%, white, transparent);
+  background-size: 200px 200px;
+  animation: twinkle 4s infinite alternate;
+  z-index: 0;
+}
+
+@keyframes twinkle {
+  from { opacity: .3; }
+  to { opacity: 1; }
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.moon {
+  font-size: 55px;
+  margin-bottom: 25px;
+  filter: drop-shadow(0 0 20px #aab9dc);
+}
+
+h1, h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(45px, 9vw, 85px);
+  letter-spacing: 3px;
+}
+
+h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #aab5ca;
+  letter-spacing: 4px;
+  font-size: 10px;
+  margin-top: 15px;
+}
+
+.content {
+  max-width: 600px;
+  line-height: 2;
+  color: #b9c4d8;
+  font-size: 14px;
+  padding: 20px;
+}
+
+.divider {
+  width: 70px;
+  height: 1px;
+  background: #8797b5;
+  margin: 25px auto;
+}
+
+button {
+  margin-top: 35px;
+  padding: 13px 35px;
+  background: transparent;
+  border: 1px solid #8c9bb8;
+  color: #e2e7f2;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  background: #25334e;
+  box-shadow: 0 0 20px #52688e;
+}
+
+.letter {
+  display: none;
+  max-width: 550px;
+  line-height: 2.2;
+  color: #d0d8e8;
+  padding: 30px;
+  border: 1px solid #384763;
+  background: rgba(25, 37, 60, .5);
+  margin-top: 30px;
+  animation: fade .8s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #8290a9;
+  font-size: 10px;
+  letter-spacing: 3px;
+  position: relative;
+  z-index: 1;
+}
